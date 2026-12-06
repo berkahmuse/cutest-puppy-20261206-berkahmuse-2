@@ -1,6 +1,7 @@
 // Draw the Cutest Puppy — cream face close-up with a pink bow.
 // Pure Node stdlib: shapes are rasterised into a supersampled buffer,
 // box-downsampled to 1024x1024 and encoded as PNG by hand.
+// Deterministic: no randomness, no external assets, same bytes every run.
 import { deflateSync } from "node:zlib";
 import { mkdirSync, writeFileSync } from "node:fs";
 import { join } from "node:path";
